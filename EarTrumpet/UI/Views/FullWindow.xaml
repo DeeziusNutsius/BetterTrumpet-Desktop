@@ -138,7 +138,8 @@
             </Border.Style>
         </Border>
         <DockPanel x:Name="ContentRoot">
-            <DockPanel DockPanel.Dock="Top">
+            <DockPanel DockPanel.Dock="Top"
+           WindowChrome.IsHitTestVisibleInChrome="True">
                 <Grid>
                    <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="*" />
