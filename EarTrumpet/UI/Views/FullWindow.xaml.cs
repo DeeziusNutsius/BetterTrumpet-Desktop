@@ -82,9 +82,8 @@ namespace EarTrumpet.UI.Views
                     ViewModel.AllDevices.Count * _windowAndItemSize;
             }
 
-            SizeToContent = ViewModel.IsManyDevicesMode ? SizeToContent.Manual : SizeToContent.WidthAndHeight;
-            ResizeMode = ViewModel.IsManyDevicesMode ? ResizeMode.CanResize : ResizeMode.NoResize;
-            this.RemoveWindowStyle(User32.WS_MAXIMIZEBOX);
+            SizeToContent = SizeToContent.Manual;
+            ResizeMode = ResizeMode.CanResize;
 
             if (WindowSizePolicy.ShouldRestoreUserSize(ViewModel.AllDevices.Count))
             {
